@@ -66,7 +66,6 @@ Conclusion : la connectivité Internet fonctionne, mais la **résolution DNS** �
 **Outil :** `dig`  
 **Machine :** poste *direction*  
 Commande :  
-```bash
 dig @192.168.0.2 www.google.com
 Résultat attendu : Le résolveur DNS doit retourner une réponse valide avec une adresse IP pour [www.google.com]
 
